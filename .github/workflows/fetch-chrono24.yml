@@ -218,7 +218,7 @@ jobs:
 
       - name: Upload Chrono24 sync metrics artifact
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: chrono24-sync-metrics
           path: ${{ env.CHRONO24_SYNC_METRICS_PATH }}
@@ -226,7 +226,7 @@ jobs:
 
       - name: Upload Playwright debug screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: playwright-debug-screenshots
           path: ${{ env.CHRONO24_PLAYWRIGHT_DEBUG_DIR }}/chrono24_debug_*.png
