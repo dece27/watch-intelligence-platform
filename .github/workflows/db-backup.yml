@@ -22,7 +22,7 @@ jobs:
       BACKUP_ALERT_EMAIL_FROM: ${{ vars.BACKUP_ALERT_EMAIL_FROM }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Validate backup configuration
         id: preflight
